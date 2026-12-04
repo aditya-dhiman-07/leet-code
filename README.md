@@ -108,6 +108,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/aditya-dhiman-07/leet-code/tree/master/0002-add-two-numbers) |
+| [0050-powx-n](https://github.com/aditya-dhiman-07/leet-code/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/aditya-dhiman-07/leet-code/tree/master/0062-unique-paths) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aditya-dhiman-07/leet-code/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -338,6 +339,7 @@
 | [0002-add-two-numbers](https://github.com/aditya-dhiman-07/leet-code/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/aditya-dhiman-07/leet-code/tree/master/0021-merge-two-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/aditya-dhiman-07/leet-code/tree/master/0025-reverse-nodes-in-k-group) |
+| [0050-powx-n](https://github.com/aditya-dhiman-07/leet-code/tree/master/0050-powx-n) |
 | [0234-palindrome-linked-list](https://github.com/aditya-dhiman-07/leet-code/tree/master/0234-palindrome-linked-list) |
 ## Prime Factorization
 |  |
