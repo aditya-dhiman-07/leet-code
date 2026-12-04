@@ -195,6 +195,7 @@
 | [0002-add-two-numbers](https://github.com/aditya-dhiman-07/leet-code/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/aditya-dhiman-07/leet-code/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/aditya-dhiman-07/leet-code/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/aditya-dhiman-07/leet-code/tree/master/0023-merge-k-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/aditya-dhiman-07/leet-code/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/aditya-dhiman-07/leet-code/tree/master/0061-rotate-list) |
 | [0092-reverse-linked-list-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0092-reverse-linked-list-ii) |
@@ -300,6 +301,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/aditya-dhiman-07/leet-code/tree/master/0004-median-of-two-sorted-arrays) |
+| [0023-merge-k-sorted-lists](https://github.com/aditya-dhiman-07/leet-code/tree/master/0023-merge-k-sorted-lists) |
 ## Counting
 |  |
 | ------- |
@@ -320,6 +322,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/aditya-dhiman-07/leet-code/tree/master/0023-merge-k-sorted-lists) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/aditya-dhiman-07/leet-code/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Binary Indexed Tree
 |  |
@@ -362,4 +365,12 @@
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/aditya-dhiman-07/leet-code/tree/master/0796-rotate-string) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/aditya-dhiman-07/leet-code/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/aditya-dhiman-07/leet-code/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
