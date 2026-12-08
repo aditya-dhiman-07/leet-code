@@ -38,6 +38,7 @@
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/aditya-dhiman-07/leet-code/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2126-destroying-asteroids](https://github.com/aditya-dhiman-07/leet-code/tree/master/2126-destroying-asteroids) |
 | [2133-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/aditya-dhiman-07/leet-code/tree/master/2133-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
+| [2256-minimum-average-difference](https://github.com/aditya-dhiman-07/leet-code/tree/master/2256-minimum-average-difference) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/aditya-dhiman-07/leet-code/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/aditya-dhiman-07/leet-code/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2747-count-zero-request-servers](https://github.com/aditya-dhiman-07/leet-code/tree/master/2747-count-zero-request-servers) |
@@ -299,6 +300,7 @@
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/aditya-dhiman-07/leet-code/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aditya-dhiman-07/leet-code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/aditya-dhiman-07/leet-code/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
+| [2256-minimum-average-difference](https://github.com/aditya-dhiman-07/leet-code/tree/master/2256-minimum-average-difference) |
 | [3312-sorted-gcd-pair-queries](https://github.com/aditya-dhiman-07/leet-code/tree/master/3312-sorted-gcd-pair-queries) |
 | [3364-minimum-positive-sum-subarray](https://github.com/aditya-dhiman-07/leet-code/tree/master/3364-minimum-positive-sum-subarray) |
 ## Divide and Conquer
