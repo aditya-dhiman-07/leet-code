@@ -115,6 +115,7 @@
 | [0002-add-two-numbers](https://github.com/aditya-dhiman-07/leet-code/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/aditya-dhiman-07/leet-code/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/aditya-dhiman-07/leet-code/tree/master/0062-unique-paths) |
+| [0231-power-of-two](https://github.com/aditya-dhiman-07/leet-code/tree/master/0231-power-of-two) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aditya-dhiman-07/leet-code/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1492-the-kth-factor-of-n](https://github.com/aditya-dhiman-07/leet-code/tree/master/1492-the-kth-factor-of-n) |
@@ -139,6 +140,7 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/aditya-dhiman-07/leet-code/tree/master/0078-subsets) |
+| [0231-power-of-two](https://github.com/aditya-dhiman-07/leet-code/tree/master/0231-power-of-two) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/aditya-dhiman-07/leet-code/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/aditya-dhiman-07/leet-code/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Dynamic Programming
@@ -348,6 +350,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/aditya-dhiman-07/leet-code/tree/master/0021-merge-two-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/aditya-dhiman-07/leet-code/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/aditya-dhiman-07/leet-code/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/aditya-dhiman-07/leet-code/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/aditya-dhiman-07/leet-code/tree/master/0234-palindrome-linked-list) |
 ## Prime Factorization
 |  |
