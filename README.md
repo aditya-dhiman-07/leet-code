@@ -97,6 +97,7 @@
 | [0091-decode-ways](https://github.com/aditya-dhiman-07/leet-code/tree/master/0091-decode-ways) |
 | [0151-reverse-words-in-a-string](https://github.com/aditya-dhiman-07/leet-code/tree/master/0151-reverse-words-in-a-string) |
 | [0796-rotate-string](https://github.com/aditya-dhiman-07/leet-code/tree/master/0796-rotate-string) |
+| [1021-remove-outermost-parentheses](https://github.com/aditya-dhiman-07/leet-code/tree/master/1021-remove-outermost-parentheses) |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/aditya-dhiman-07/leet-code/tree/master/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
 | [2032-largest-odd-number-in-string](https://github.com/aditya-dhiman-07/leet-code/tree/master/2032-largest-odd-number-in-string) |
 | [2133-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/aditya-dhiman-07/leet-code/tree/master/2133-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
@@ -372,6 +373,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/aditya-dhiman-07/leet-code/tree/master/0094-binary-tree-inorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/aditya-dhiman-07/leet-code/tree/master/0234-palindrome-linked-list) |
+| [1021-remove-outermost-parentheses](https://github.com/aditya-dhiman-07/leet-code/tree/master/1021-remove-outermost-parentheses) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -389,4 +391,8 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/aditya-dhiman-07/leet-code/tree/master/0023-merge-k-sorted-lists) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/aditya-dhiman-07/leet-code/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
