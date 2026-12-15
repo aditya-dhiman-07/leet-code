@@ -120,6 +120,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/aditya-dhiman-07/leet-code/tree/master/0002-add-two-numbers) |
+| [0029-divide-two-integers](https://github.com/aditya-dhiman-07/leet-code/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/aditya-dhiman-07/leet-code/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/aditya-dhiman-07/leet-code/tree/master/0062-unique-paths) |
 | [0231-power-of-two](https://github.com/aditya-dhiman-07/leet-code/tree/master/0231-power-of-two) |
@@ -147,6 +148,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/aditya-dhiman-07/leet-code/tree/master/0029-divide-two-integers) |
 | [0078-subsets](https://github.com/aditya-dhiman-07/leet-code/tree/master/0078-subsets) |
 | [0137-single-number-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0137-single-number-ii) |
 | [0231-power-of-two](https://github.com/aditya-dhiman-07/leet-code/tree/master/0231-power-of-two) |
