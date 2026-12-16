@@ -1,4 +1,5 @@
 class Solution {
+// bit manipulation approach
 public:
     vector<vector<int>> subsets(vector<int>& nums) {
         int n = nums.size();
