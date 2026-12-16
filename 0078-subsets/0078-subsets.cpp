@@ -1,23 +1,21 @@
 class Solution {
 public:
     vector<vector<int>> subsets(vector<int>& nums) {
-        vector<vector<int>> res;
-        vector<int> subset;
-
-        createSubset(nums, 0, res, subset);
-        return res;        
-    }
-
-    void createSubset(vector<int>& nums, int index, vector<vector<int>>& res, vector<int>& subset) {
-        if (index == nums.size()) {
-            res.push_back(subset);
-            return;
+        int n = nums.size();
+        int subsets = (1<<n);
+        vector<vector<int>>ans;
+        for(int i = 0; i<subsets; i++){
+            vector<int>arr;
+            // generates elements to be selected in the ans arr as subset by following the bit filling principle in binary number
+            // 000 - no element selected, 001 element at 0th index selected and like this
+            for(int j = 0; j<n; j++){
+                // check if ith bit is set
+                if(i&(1<<j)){
+                    arr.push_back(nums[j]);
+                }
+            }
+            ans.push_back(arr);
         }
-
-        subset.push_back(nums[index]);
-        createSubset(nums, index + 1, res, subset);
-
-        subset.pop_back();
-        createSubset(nums, index + 1, res, subset);
-    }    
+        return ans;
+    }
 };
