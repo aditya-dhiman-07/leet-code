@@ -15,6 +15,7 @@ public:
             for(int j = 0; j<n; j++){
                 // check for set bit
                 if(i&(1<<j)){
+                    // Skip if nums[j] is a duplicate of nums[j-1] and nums[j-1] was not picked
                     if(j>0 && nums[j]==nums[j-1] && !(i&(1<<(j-1)))){
                         valid = false;
                         break;
