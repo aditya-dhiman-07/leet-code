@@ -1,12 +1,15 @@
 // recursive subset genration approach
 class Solution {
+// in this what we did is that we first took the numbers and then pop them making every spot in a array have two options one to take the current number and the other to not take....
+// helping us get all the subsets.....
 private:
+    // GOAT of recursive helper functions remember it..
     void addSubsets(int idx, vector<vector<int>>& ans, vector<int>& temp, vector<int>& nums, int n){
         if(idx>=n){
             ans.push_back(temp);
             return;
         }
-        //take
+        //take/pick this element to be in ans
         temp.push_back(nums[idx]);
         addSubsets(idx+1,ans,temp,nums,n);
 
