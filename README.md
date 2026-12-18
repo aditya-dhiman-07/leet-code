@@ -136,6 +136,7 @@
 | [1674-minimum-operations-to-make-array-equal](https://github.com/aditya-dhiman-07/leet-code/tree/master/1674-minimum-operations-to-make-array-equal) |
 | [1761-count-sorted-vowel-strings](https://github.com/aditya-dhiman-07/leet-code/tree/master/1761-count-sorted-vowel-strings) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/aditya-dhiman-07/leet-code/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
+| [1922-count-good-numbers](https://github.com/aditya-dhiman-07/leet-code/tree/master/1922-count-good-numbers) |
 | [2032-largest-odd-number-in-string](https://github.com/aditya-dhiman-07/leet-code/tree/master/2032-largest-odd-number-in-string) |
 | [2409-count-days-spent-together](https://github.com/aditya-dhiman-07/leet-code/tree/master/2409-count-days-spent-together) |
 | [2698-find-the-punishment-number-of-an-integer](https://github.com/aditya-dhiman-07/leet-code/tree/master/2698-find-the-punishment-number-of-an-integer) |
@@ -380,6 +381,7 @@
 | [0050-powx-n](https://github.com/aditya-dhiman-07/leet-code/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/aditya-dhiman-07/leet-code/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/aditya-dhiman-07/leet-code/tree/master/0234-palindrome-linked-list) |
+| [1922-count-good-numbers](https://github.com/aditya-dhiman-07/leet-code/tree/master/1922-count-good-numbers) |
 ## Prime Factorization
 |  |
 | ------- |
