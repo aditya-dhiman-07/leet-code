@@ -98,6 +98,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/aditya-dhiman-07/leet-code/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/aditya-dhiman-07/leet-code/tree/master/0008-string-to-integer-atoi) |
+| [0022-generate-parentheses](https://github.com/aditya-dhiman-07/leet-code/tree/master/0022-generate-parentheses) |
 | [0091-decode-ways](https://github.com/aditya-dhiman-07/leet-code/tree/master/0091-decode-ways) |
 | [0151-reverse-words-in-a-string](https://github.com/aditya-dhiman-07/leet-code/tree/master/0151-reverse-words-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/aditya-dhiman-07/leet-code/tree/master/0451-sort-characters-by-frequency) |
@@ -114,6 +115,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/aditya-dhiman-07/leet-code/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/aditya-dhiman-07/leet-code/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0090-subsets-ii) |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/aditya-dhiman-07/leet-code/tree/master/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
@@ -162,6 +164,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/aditya-dhiman-07/leet-code/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/aditya-dhiman-07/leet-code/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/aditya-dhiman-07/leet-code/tree/master/0062-unique-paths) |
 | [0091-decode-ways](https://github.com/aditya-dhiman-07/leet-code/tree/master/0091-decode-ways) |
 | [0410-split-array-largest-sum](https://github.com/aditya-dhiman-07/leet-code/tree/master/0410-split-array-largest-sum) |
@@ -416,6 +419,7 @@
 ## Bracket Sequences
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/aditya-dhiman-07/leet-code/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/aditya-dhiman-07/leet-code/tree/master/1021-remove-outermost-parentheses) |
 ## Manacher
 |  |
