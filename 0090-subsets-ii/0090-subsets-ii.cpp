@@ -1,33 +1,27 @@
 class Solution {
-// bitwise approach
+// recursive approach
+private:
+    void generate(vector<int>&nums ,vector<vector<int>>&ans, vector<int>&temp, int i, int n){
+        if(i==n) {
+            ans.push_back(temp);
+            return;
+        }
+        // take
+        temp.push_back(nums[i]);
+        generate(nums,ans,temp,i+1,n);
+        while(i<n-1&& nums[i]==nums[i+1]) i++;
+        // not take
+        temp.pop_back();
+        generate(nums,ans,temp,i+1,n);
+    }
 public:
     vector<vector<int>> subsetsWithDup(vector<int>& nums) {
         int n = nums.size();
         int subsets = 1<<n;
         vector<vector<int>> ans;
         sort(nums.begin(),nums.end());
-        // 1.solve half the issue for duplicates using sort
-        for(int i = 0; i<subsets; i++){
-            vector<int>a;
-            bool valid = true;
-            // generates elements to be selected in the ans arr as subset by following the bit filling principle in binary number
-            // 000 - no element selected, 001 element at 0th index selected and like this
-            for(int j = 0; j<n; j++){
-                // check for set bit
-                if(i&(1<<j)){
-                    // Skip if nums[j] is a duplicate of nums[j-1] and nums[j-1] was not picked
-                    if(j>0 && nums[j]==nums[j-1] && !(i&(1<<(j-1)))){
-                        valid = false;
-                        break;
-                    }
-                    a.push_back(nums[j]);
-                }
-            }
-            if(valid){
-                ans.push_back(move(a));
-            }      
-        }
-
+        vector<int> temp;
+        generate(nums,ans,temp,0,n);
         return ans;
     }
 };
