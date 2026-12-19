@@ -10,6 +10,7 @@
 | [0018-4sum](https://github.com/aditya-dhiman-07/leet-code/tree/master/0018-4sum) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aditya-dhiman-07/leet-code/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0039-combination-sum](https://github.com/aditya-dhiman-07/leet-code/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0040-combination-sum-ii) |
 | [0056-merge-intervals](https://github.com/aditya-dhiman-07/leet-code/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/aditya-dhiman-07/leet-code/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/aditya-dhiman-07/leet-code/tree/master/0074-search-a-2d-matrix) |
@@ -118,6 +119,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/aditya-dhiman-07/leet-code/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/aditya-dhiman-07/leet-code/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/aditya-dhiman-07/leet-code/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0090-subsets-ii) |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/aditya-dhiman-07/leet-code/tree/master/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
