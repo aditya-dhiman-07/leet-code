@@ -10,7 +10,7 @@ private:
         
         for(int i = start; i<candidates.size(); i++){
             // if target is less than current element return
-            if(target<candidates[i]) return;
+            if(target<candidates[i]) break;
             
             // add current element to the ans 
             temp.push_back(candidates[i]);
