@@ -1,21 +1,20 @@
-// take / not take approach...
+// for loop approach to avoid duplicates and reduce recurion calls
 class Solution {
     void generate(vector<vector<int>> &ans, vector<int> &temp, vector<int> &candidates, int target, int index){
         if(target==0){
             ans.push_back(temp);
             return;
         }
-        if(index == candidates.size()) return;
-        if(target<candidates[index]) return;
-        
-        temp.push_back(candidates[index]);
-        generate(ans,temp,candidates,target-candidates[index],index+1);
-        temp.pop_back();
-        while(index + 1 < candidates.size() &&
-              candidates[index] == candidates[index + 1]) {
-            index++;
+        for(int i = index; i<candidates.size(); i++){
+            // Skip duplicates at the same recursion level
+            if(i>index&&candidates[i]==candidates[i-1]){
+                continue;
+            }
+            if(candidates[i]>target) break;
+            temp.push_back(candidates[i]);
+            generate(ans,temp,candidates,target-candidates[i],i+1);
+            temp.pop_back();
         }
-        generate(ans,temp,candidates,target,index+1);
     }
 public:
     vector<vector<int>> combinationSum2(vector<int>& candidates, int target) {
