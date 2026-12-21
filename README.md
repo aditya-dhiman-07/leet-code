@@ -24,6 +24,7 @@
 | [0455-assign-cookies](https://github.com/aditya-dhiman-07/leet-code/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/aditya-dhiman-07/leet-code/tree/master/0485-max-consecutive-ones) |
+| [0860-lemonade-change](https://github.com/aditya-dhiman-07/leet-code/tree/master/0860-lemonade-change) |
 | [0864-image-overlap](https://github.com/aditya-dhiman-07/leet-code/tree/master/0864-image-overlap) |
 | [0881-boats-to-save-people](https://github.com/aditya-dhiman-07/leet-code/tree/master/0881-boats-to-save-people) |
 | [0907-koko-eating-bananas](https://github.com/aditya-dhiman-07/leet-code/tree/master/0907-koko-eating-bananas) |
@@ -91,6 +92,7 @@
 | [0011-container-with-most-water](https://github.com/aditya-dhiman-07/leet-code/tree/master/0011-container-with-most-water) |
 | [0410-split-array-largest-sum](https://github.com/aditya-dhiman-07/leet-code/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/aditya-dhiman-07/leet-code/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/aditya-dhiman-07/leet-code/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/aditya-dhiman-07/leet-code/tree/master/0881-boats-to-save-people) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/aditya-dhiman-07/leet-code/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [2032-largest-odd-number-in-string](https://github.com/aditya-dhiman-07/leet-code/tree/master/2032-largest-odd-number-in-string) |
