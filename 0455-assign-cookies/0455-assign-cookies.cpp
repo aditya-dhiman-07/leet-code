@@ -1,19 +1,25 @@
 class Solution {
 public:
     int findContentChildren(vector<int>& g, vector<int>& s) {
-        int m = g.size(), n = s.size();
         sort(g.begin(),g.end());
         sort(s.begin(),s.end());
-        int gi = 0; 
-        int si = 0;
-        int cnt = 0;
-        while(gi<m&&si<n){
-            if(s[si]>=g[gi]){
-                cnt++;
-                gi++;
+
+        int i=0,j=0;
+        int count=0;
+
+        while(i<g.size() && j<s.size()){
+            if(s[j]>=g[i]){
+                count++;
+                i++;
+                j++;
             }
-            si++;
+            else{
+                j++;
+            }
+
+
         }
-        return cnt;
+        return count ;
+        
     }
 };
