@@ -1,25 +1,20 @@
 class Solution {
 public:
+// easy problem just sort the arrays and then assign the cokkies to child with its increasing order whereever the greed of child matches to the size of the cookiee else skip that size.......
     int findContentChildren(vector<int>& g, vector<int>& s) {
+        int m = g.size(), n = s.size();
         sort(g.begin(),g.end());
         sort(s.begin(),s.end());
-
-        int i=0,j=0;
-        int count=0;
-
-        while(i<g.size() && j<s.size()){
-            if(s[j]>=g[i]){
-                count++;
-                i++;
-                j++;
+        int gi = 0; 
+        int si = 0;
+        int cnt = 0;
+        while(gi<m&&si<n){
+            if(s[si]>=g[gi]){
+                cnt++;
+                gi++;
             }
-            else{
-                j++;
-            }
-
-
+            si++;
         }
-        return count ;
-        
+        return cnt;
     }
 };
