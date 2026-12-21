@@ -1,5 +1,7 @@
 class Solution {
 public:
+// easy ahh tricky question 
+// just make the jumps large enough to cross their index
     bool canJump(vector<int>& nums) {
         int n = nums.size();
         if(n==1) return true;
