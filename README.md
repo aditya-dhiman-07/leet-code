@@ -18,6 +18,7 @@
 | [0078-subsets](https://github.com/aditya-dhiman-07/leet-code/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0090-subsets-ii) |
 | [0137-single-number-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0137-single-number-ii) |
+| [0204-count-primes](https://github.com/aditya-dhiman-07/leet-code/tree/master/0204-count-primes) |
 | [0216-combination-sum-iii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0216-combination-sum-iii) |
 | [0410-split-array-largest-sum](https://github.com/aditya-dhiman-07/leet-code/tree/master/0410-split-array-largest-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/aditya-dhiman-07/leet-code/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -146,6 +147,7 @@
 | [0029-divide-two-integers](https://github.com/aditya-dhiman-07/leet-code/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/aditya-dhiman-07/leet-code/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/aditya-dhiman-07/leet-code/tree/master/0062-unique-paths) |
+| [0204-count-primes](https://github.com/aditya-dhiman-07/leet-code/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/aditya-dhiman-07/leet-code/tree/master/0231-power-of-two) |
 | [0371-sum-of-two-integers](https://github.com/aditya-dhiman-07/leet-code/tree/master/0371-sum-of-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aditya-dhiman-07/leet-code/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -195,6 +197,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/aditya-dhiman-07/leet-code/tree/master/0204-count-primes) |
 | [1291-sequential-digits](https://github.com/aditya-dhiman-07/leet-code/tree/master/1291-sequential-digits) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/aditya-dhiman-07/leet-code/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/aditya-dhiman-07/leet-code/tree/master/3751-total-waviness-of-numbers-in-range-i) |
@@ -380,6 +383,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/aditya-dhiman-07/leet-code/tree/master/0204-count-primes) |
 | [1492-the-kth-factor-of-n](https://github.com/aditya-dhiman-07/leet-code/tree/master/1492-the-kth-factor-of-n) |
 | [3312-sorted-gcd-pair-queries](https://github.com/aditya-dhiman-07/leet-code/tree/master/3312-sorted-gcd-pair-queries) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/aditya-dhiman-07/leet-code/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
@@ -457,4 +461,16 @@
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/aditya-dhiman-07/leet-code/tree/master/0451-sort-characters-by-frequency) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/aditya-dhiman-07/leet-code/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/aditya-dhiman-07/leet-code/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/aditya-dhiman-07/leet-code/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
