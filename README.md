@@ -118,6 +118,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/aditya-dhiman-07/leet-code/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/aditya-dhiman-07/leet-code/tree/master/0022-generate-parentheses) |
 | [0091-decode-ways](https://github.com/aditya-dhiman-07/leet-code/tree/master/0091-decode-ways) |
+| [0131-palindrome-partitioning](https://github.com/aditya-dhiman-07/leet-code/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/aditya-dhiman-07/leet-code/tree/master/0151-reverse-words-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/aditya-dhiman-07/leet-code/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/aditya-dhiman-07/leet-code/tree/master/0796-rotate-string) |
@@ -141,6 +142,7 @@
 | [0047-permutations-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/aditya-dhiman-07/leet-code/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/aditya-dhiman-07/leet-code/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0216-combination-sum-iii) |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/aditya-dhiman-07/leet-code/tree/master/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
 | [2698-find-the-punishment-number-of-an-integer](https://github.com/aditya-dhiman-07/leet-code/tree/master/2698-find-the-punishment-number-of-an-integer) |
@@ -194,6 +196,7 @@
 | [0055-jump-game](https://github.com/aditya-dhiman-07/leet-code/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/aditya-dhiman-07/leet-code/tree/master/0062-unique-paths) |
 | [0091-decode-ways](https://github.com/aditya-dhiman-07/leet-code/tree/master/0091-decode-ways) |
+| [0131-palindrome-partitioning](https://github.com/aditya-dhiman-07/leet-code/tree/master/0131-palindrome-partitioning) |
 | [0410-split-array-largest-sum](https://github.com/aditya-dhiman-07/leet-code/tree/master/0410-split-array-largest-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aditya-dhiman-07/leet-code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1761-count-sorted-vowel-strings](https://github.com/aditya-dhiman-07/leet-code/tree/master/1761-count-sorted-vowel-strings) |
