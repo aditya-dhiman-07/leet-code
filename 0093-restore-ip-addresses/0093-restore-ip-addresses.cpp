@@ -7,7 +7,7 @@
 // now push the created subips in a arr and then store it and copy the answer to the main vector of ip's
 class Solution {
 private:
-    void backtrack(vector<vector<string>> &ans, vector<string> &temp, string &s, int n, int idx, int left){
+    void backtrack(vector<string> &ans, string &temp, string &s, int n, int idx, int left){
         if((left==0)&&(idx==n)){
             ans.push_back(temp);
             return;
@@ -22,10 +22,11 @@ private:
             if(x>255) continue;
             if(rem<left-1) continue;
             if((rem/3 + (rem%3!=0)) > left-1) continue;
-
-            temp.push_back(subIP);
+            int prevLen = temp.size();
+            temp+=subIP;
+            if(left!=1) temp+=".";
             backtrack(ans,temp,s,n,i+1,left-1);
-            temp.pop_back();
+            temp.erase(prevLen);
         }
     }
 
@@ -34,19 +35,10 @@ public:
         int n = s.size();
         if(n<4||n>12) return {};
 
-        vector<vector<string>> preAns;
-        vector<string> temp;
-
-        backtrack(preAns,temp,s,n,0,4);
         vector<string> ans;
-        for(int i = 0; i<preAns.size(); i++){
-            string curr = "";
-            for(int j = 0; j<4; j++){
-                curr+=preAns[i][j];
-                if(j!=3) curr+='.';
-            }
-            ans.push_back(curr);
-        }
+        string temp;
+
+        backtrack(ans,temp,s,n,0,4);
         return ans;
     }
 };
