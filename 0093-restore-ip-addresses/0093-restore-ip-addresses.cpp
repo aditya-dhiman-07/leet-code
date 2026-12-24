@@ -4,7 +4,7 @@
 // - stoi(subip) > 255  (int value of sub ip) 
 // - number of leftout subip can't be genrated by remaing choice (192.21.2) - in this the fourth sub ip cant be genreated
 // - the rem should only genrate left out subip not more
-// now push the created subips in a arr and then store it and copy the answer to the main vector of ip's
+// now push the created subips in a string and then store it and copy the answer to the main vector of ip's
 class Solution {
 private:
     void backtrack(vector<string> &ans, string &temp, string &s, int n, int idx, int left){
