@@ -5,15 +5,15 @@
 // aab|b and aabb| not as these two don't have palindrome to the left of the partition
 class Solution {
 private:
-    void backtrack(vector<vector<string>> &ans, vector<string> &temp,string s, int n, int idx){
-        if(idx==n){
+    void backtrack(vector<vector<string>> &ans, vector<string> &temp,string s, int idx){
+        if(idx==s.size()){
             ans.push_back(temp);
             return;
         }
-        for(int i = idx; i<n; i++){
+        for(int i = idx; i<s.size(); i++){
             if(isPalindrome(s,idx,i)){
                 temp.push_back(s.substr(idx, i-idx+1));
-                backtrack(ans,temp,s,n,i+1);
+                backtrack(ans,temp,s,i+1);
                 temp.pop_back();
             }
         }
@@ -27,10 +27,9 @@ private:
     }
 public:
     vector<vector<string>> partition(string s) {
-        int n = s.size();
         vector<vector<string>> ans;
         vector<string>temp;
-        backtrack(ans,temp,s,n,0);
+        backtrack(ans,temp,s,0);
         return ans;
     }
 };
