@@ -1,3 +1,8 @@
+// didn't click to me had to wactch a video 
+// idea was to check if the string genreated on the left of current partion is palindrome or not 
+// did this by looping with backtracking in which we passed the index upto which by doing a partition a palindrome is formed and then checking for the next valid partition and then passing it to ans
+// if you didnt understand how it worked do it yourself by doing it on paper on string "aabb" with its child as "a|abb"&&"aa|bb"
+// aab|b and aabb| not as these two don't have palindrome to the left of the partition
 class Solution {
 private:
     void backtrack(vector<vector<string>> &ans, vector<string> &temp,string s, int n, int idx){
