@@ -26,6 +26,8 @@ private:
             temp+=subIP;
             if(left!=1) temp+=".";
             backtrack(ans,temp,s,n,i+1,left-1);
+            // doing this we restore the string to its previous state before adding subip and .
+            // works like a push_back
             temp.erase(prevLen);
         }
     }
