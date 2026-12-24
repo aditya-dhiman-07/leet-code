@@ -12,6 +12,7 @@
 | [0039-combination-sum](https://github.com/aditya-dhiman-07/leet-code/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/aditya-dhiman-07/leet-code/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0047-permutations-ii) |
 | [0055-jump-game](https://github.com/aditya-dhiman-07/leet-code/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/aditya-dhiman-07/leet-code/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/aditya-dhiman-07/leet-code/tree/master/0073-set-matrix-zeroes) |
@@ -137,6 +138,7 @@
 | [0039-combination-sum](https://github.com/aditya-dhiman-07/leet-code/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/aditya-dhiman-07/leet-code/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/aditya-dhiman-07/leet-code/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0216-combination-sum-iii) |
@@ -227,6 +229,7 @@
 | ------- |
 | [0015-3sum](https://github.com/aditya-dhiman-07/leet-code/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/aditya-dhiman-07/leet-code/tree/master/0018-4sum) |
+| [0047-permutations-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0047-permutations-ii) |
 | [0056-merge-intervals](https://github.com/aditya-dhiman-07/leet-code/tree/master/0056-merge-intervals) |
 | [0148-sort-list](https://github.com/aditya-dhiman-07/leet-code/tree/master/0148-sort-list) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/aditya-dhiman-07/leet-code/tree/master/0442-find-all-duplicates-in-an-array) |
