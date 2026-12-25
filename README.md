@@ -13,6 +13,7 @@
 | [0040-combination-sum-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/aditya-dhiman-07/leet-code/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/aditya-dhiman-07/leet-code/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/aditya-dhiman-07/leet-code/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/aditya-dhiman-07/leet-code/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/aditya-dhiman-07/leet-code/tree/master/0073-set-matrix-zeroes) |
@@ -143,6 +144,7 @@
 | [0040-combination-sum-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/aditya-dhiman-07/leet-code/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/aditya-dhiman-07/leet-code/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/aditya-dhiman-07/leet-code/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/aditya-dhiman-07/leet-code/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0090-subsets-ii) |
@@ -488,4 +490,8 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/aditya-dhiman-07/leet-code/tree/master/0204-count-primes) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/aditya-dhiman-07/leet-code/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
