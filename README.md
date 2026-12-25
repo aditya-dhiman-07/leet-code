@@ -18,6 +18,7 @@
 | [0073-set-matrix-zeroes](https://github.com/aditya-dhiman-07/leet-code/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/aditya-dhiman-07/leet-code/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/aditya-dhiman-07/leet-code/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/aditya-dhiman-07/leet-code/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0090-subsets-ii) |
 | [0137-single-number-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0137-single-number-ii) |
 | [0204-count-primes](https://github.com/aditya-dhiman-07/leet-code/tree/master/0204-count-primes) |
@@ -117,6 +118,7 @@
 | [0008-string-to-integer-atoi](https://github.com/aditya-dhiman-07/leet-code/tree/master/0008-string-to-integer-atoi) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/aditya-dhiman-07/leet-code/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/aditya-dhiman-07/leet-code/tree/master/0022-generate-parentheses) |
+| [0079-word-search](https://github.com/aditya-dhiman-07/leet-code/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/aditya-dhiman-07/leet-code/tree/master/0091-decode-ways) |
 | [0093-restore-ip-addresses](https://github.com/aditya-dhiman-07/leet-code/tree/master/0093-restore-ip-addresses) |
 | [0131-palindrome-partitioning](https://github.com/aditya-dhiman-07/leet-code/tree/master/0131-palindrome-partitioning) |
@@ -142,6 +144,7 @@
 | [0046-permutations](https://github.com/aditya-dhiman-07/leet-code/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/aditya-dhiman-07/leet-code/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/aditya-dhiman-07/leet-code/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0090-subsets-ii) |
 | [0093-restore-ip-addresses](https://github.com/aditya-dhiman-07/leet-code/tree/master/0093-restore-ip-addresses) |
 | [0131-palindrome-partitioning](https://github.com/aditya-dhiman-07/leet-code/tree/master/0131-palindrome-partitioning) |
@@ -284,6 +287,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/aditya-dhiman-07/leet-code/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/aditya-dhiman-07/leet-code/tree/master/0094-binary-tree-inorder-traversal) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/aditya-dhiman-07/leet-code/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0386-lexicographical-numbers](https://github.com/aditya-dhiman-07/leet-code/tree/master/0386-lexicographical-numbers) |
@@ -351,6 +355,7 @@
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/aditya-dhiman-07/leet-code/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/aditya-dhiman-07/leet-code/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/aditya-dhiman-07/leet-code/tree/master/0079-word-search) |
 | [0864-image-overlap](https://github.com/aditya-dhiman-07/leet-code/tree/master/0864-image-overlap) |
 | [1572-subrectangle-queries](https://github.com/aditya-dhiman-07/leet-code/tree/master/1572-subrectangle-queries) |
 ## Design
