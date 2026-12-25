@@ -1,26 +1,28 @@
 class Solution {
 private:
-    bool backtrack(vector<vector<char>>& board, string& word, int row,int col,int idx){
-        if(idx == word.size()){
-            return true;
-        }
-        int rows = board.size();
-        int cols = board[0].size();
-        if(row<0||col<0||row>=rows||col>=cols) return false;
-        char saved = board[row][col];
-        if(saved!=word[idx]) return false;
-        board[row][col] = '#';
-        bool found = backtrack(board,word,row-1,col,idx+1)||backtrack(board,word,row+1,col,idx+1)||backtrack(board,word,row,col-1,idx+1)||backtrack(board,word,row,col+1,idx+1);
-        board[row][col] = saved;
+    bool dfs(vector<vector<char>>& board, string& word, int i, int j, int idx){
+        if(idx==word.size()) return true;
+        int m = board.size();
+        int n = board[0].size();
+        if(i<0||i>=m||j<0||j>=n) return false;
+        if(board[i][j]!=word[idx]) return false;
+
+        char saved = board[i][j];
+        board[i][j] = '#';
+
+        bool found = dfs(board,word,i+1,j,idx+1)||dfs(board,word,i-1,j,idx+1)||dfs(board,word,i,j+1,idx+1)||dfs(board,word,i,j-1,idx+1);
+
+        board[i][j] = saved;
         return found;
+
     }
 public:
     bool exist(vector<vector<char>>& board, string word) {
-        int rows = board.size();
-        int cols = board[0].size();
-        for(int row = 0; row<rows; row++){
-            for(int col = 0; col<cols; col++){
-                if(backtrack(board,word,row,col,0)) return true;
+        int m = board.size();
+        int n = board[0].size();
+        for(int i = 0; i<m ; i++){
+            for(int j = 0; j<n; j++){
+                if(dfs(board,word,i,j,0)) return true;
             }
         }
         return false;
