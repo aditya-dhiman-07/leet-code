@@ -7,11 +7,9 @@ public:
         if(n==1) return true;
         int maxl = nums[0];
         for(int i = 0; i<n; i++){
-            int l = i+nums[i];
-            if(maxl>=i){
-                maxl = max(maxl,l);
-            }
-            else return false;
+            if(maxl<i) return false;
+            maxl = max(maxl,i+nums[i]);
+            if(maxl>=n-1) return true;
         }
         return true;
     }
