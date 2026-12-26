@@ -5,24 +5,13 @@ public:
     bool canJump(vector<int>& nums) {
         int n = nums.size();
         if(n==1) return true;
-        bool flag = true;
-        int i = n-2;
-        while(i>=0){
-            if(nums[i]==0){
-                int gap = 1;
-                i--;
-                while(i>=0){
-                    if(nums[i]>gap) {
-                        flag = false;
-                        break;
-                    }
-                    i--;
-                    gap++;
-                }
-                if(flag) return false;
-                flag = true;
+        int maxl = nums[0];
+        for(int i = 0; i<n; i++){
+            int l = i+nums[i];
+            if(maxl>=i){
+                maxl = max(maxl,l);
             }
-            i--;
+            else return false;
         }
         return true;
     }
