@@ -135,6 +135,7 @@
 | [2887-sort-vowels-in-a-string](https://github.com/aditya-dhiman-07/leet-code/tree/master/2887-sort-vowels-in-a-string) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/aditya-dhiman-07/leet-code/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/aditya-dhiman-07/leet-code/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/aditya-dhiman-07/leet-code/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
@@ -182,6 +183,7 @@
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/aditya-dhiman-07/leet-code/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/aditya-dhiman-07/leet-code/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/aditya-dhiman-07/leet-code/tree/master/3894-traffic-signal-color) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/aditya-dhiman-07/leet-code/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/aditya-dhiman-07/leet-code/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 | [4248-count-commas-in-range-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/4248-count-commas-in-range-ii) |
@@ -397,6 +399,7 @@
 | [1929-concatenation-of-array](https://github.com/aditya-dhiman-07/leet-code/tree/master/1929-concatenation-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aditya-dhiman-07/leet-code/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/aditya-dhiman-07/leet-code/tree/master/2295-replace-elements-in-an-array) |
+| [3894-traffic-signal-color](https://github.com/aditya-dhiman-07/leet-code/tree/master/3894-traffic-signal-color) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/aditya-dhiman-07/leet-code/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 ## Number Theory
 |  |
