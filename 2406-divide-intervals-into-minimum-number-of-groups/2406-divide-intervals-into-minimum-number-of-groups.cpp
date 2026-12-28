@@ -2,6 +2,7 @@ class Solution {
 public:
     int minGroups(vector<vector<int>>& intervals) {
         int n = intervals.size();
+        // seperate the arrival and departure time and sort the them independently
         vector<int> arv;
         vector<int> dep;
         for(auto& interval : intervals){
@@ -14,6 +15,7 @@ public:
         int cnt = 0;
         int i = 0, j = 0;
         while(i<n&&j<n){
+            // if the arrival and departue time collide increase the count of number of platforms
             if(arv[i]<=dep[j]){
                 i++;
                 cnt++;
