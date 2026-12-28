@@ -26,6 +26,7 @@
 | [0204-count-primes](https://github.com/aditya-dhiman-07/leet-code/tree/master/0204-count-primes) |
 | [0216-combination-sum-iii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0216-combination-sum-iii) |
 | [0410-split-array-largest-sum](https://github.com/aditya-dhiman-07/leet-code/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/aditya-dhiman-07/leet-code/tree/master/0435-non-overlapping-intervals) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/aditya-dhiman-07/leet-code/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aditya-dhiman-07/leet-code/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0455-assign-cookies](https://github.com/aditya-dhiman-07/leet-code/tree/master/0455-assign-cookies) |
@@ -102,6 +103,7 @@
 | [0045-jump-game-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/aditya-dhiman-07/leet-code/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/aditya-dhiman-07/leet-code/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/aditya-dhiman-07/leet-code/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/aditya-dhiman-07/leet-code/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/aditya-dhiman-07/leet-code/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/aditya-dhiman-07/leet-code/tree/master/0881-boats-to-save-people) |
@@ -211,6 +213,7 @@
 | [0091-decode-ways](https://github.com/aditya-dhiman-07/leet-code/tree/master/0091-decode-ways) |
 | [0131-palindrome-partitioning](https://github.com/aditya-dhiman-07/leet-code/tree/master/0131-palindrome-partitioning) |
 | [0410-split-array-largest-sum](https://github.com/aditya-dhiman-07/leet-code/tree/master/0410-split-array-largest-sum) |
+| [0435-non-overlapping-intervals](https://github.com/aditya-dhiman-07/leet-code/tree/master/0435-non-overlapping-intervals) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aditya-dhiman-07/leet-code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1761-count-sorted-vowel-strings](https://github.com/aditya-dhiman-07/leet-code/tree/master/1761-count-sorted-vowel-strings) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/aditya-dhiman-07/leet-code/tree/master/3751-total-waviness-of-numbers-in-range-i) |
@@ -248,6 +251,7 @@
 | [0047-permutations-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/0047-permutations-ii) |
 | [0056-merge-intervals](https://github.com/aditya-dhiman-07/leet-code/tree/master/0056-merge-intervals) |
 | [0148-sort-list](https://github.com/aditya-dhiman-07/leet-code/tree/master/0148-sort-list) |
+| [0435-non-overlapping-intervals](https://github.com/aditya-dhiman-07/leet-code/tree/master/0435-non-overlapping-intervals) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/aditya-dhiman-07/leet-code/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/aditya-dhiman-07/leet-code/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/aditya-dhiman-07/leet-code/tree/master/0455-assign-cookies) |
