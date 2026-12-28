@@ -58,6 +58,7 @@
 | [2256-minimum-average-difference](https://github.com/aditya-dhiman-07/leet-code/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/aditya-dhiman-07/leet-code/tree/master/2295-replace-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/aditya-dhiman-07/leet-code/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/aditya-dhiman-07/leet-code/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/aditya-dhiman-07/leet-code/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/aditya-dhiman-07/leet-code/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2747-count-zero-request-servers](https://github.com/aditya-dhiman-07/leet-code/tree/master/2747-count-zero-request-servers) |
@@ -113,6 +114,7 @@
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/aditya-dhiman-07/leet-code/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2126-destroying-asteroids](https://github.com/aditya-dhiman-07/leet-code/tree/master/2126-destroying-asteroids) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/aditya-dhiman-07/leet-code/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/aditya-dhiman-07/leet-code/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/aditya-dhiman-07/leet-code/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/aditya-dhiman-07/leet-code/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -263,6 +265,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/aditya-dhiman-07/leet-code/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2126-destroying-asteroids](https://github.com/aditya-dhiman-07/leet-code/tree/master/2126-destroying-asteroids) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/aditya-dhiman-07/leet-code/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/aditya-dhiman-07/leet-code/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/aditya-dhiman-07/leet-code/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2747-count-zero-request-servers](https://github.com/aditya-dhiman-07/leet-code/tree/master/2747-count-zero-request-servers) |
 | [2887-sort-vowels-in-a-string](https://github.com/aditya-dhiman-07/leet-code/tree/master/2887-sort-vowels-in-a-string) |
@@ -355,6 +358,7 @@
 | [0881-boats-to-save-people](https://github.com/aditya-dhiman-07/leet-code/tree/master/0881-boats-to-save-people) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aditya-dhiman-07/leet-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/aditya-dhiman-07/leet-code/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/aditya-dhiman-07/leet-code/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/aditya-dhiman-07/leet-code/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/aditya-dhiman-07/leet-code/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/aditya-dhiman-07/leet-code/tree/master/4242-sum-of-gcd-of-formed-pairs) |
@@ -387,6 +391,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aditya-dhiman-07/leet-code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/aditya-dhiman-07/leet-code/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [2256-minimum-average-difference](https://github.com/aditya-dhiman-07/leet-code/tree/master/2256-minimum-average-difference) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/aditya-dhiman-07/leet-code/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3312-sorted-gcd-pair-queries](https://github.com/aditya-dhiman-07/leet-code/tree/master/3312-sorted-gcd-pair-queries) |
 | [3364-minimum-positive-sum-subarray](https://github.com/aditya-dhiman-07/leet-code/tree/master/3364-minimum-positive-sum-subarray) |
 ## Divide and Conquer
@@ -423,6 +428,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/aditya-dhiman-07/leet-code/tree/master/0023-merge-k-sorted-lists) |
 | [0451-sort-characters-by-frequency](https://github.com/aditya-dhiman-07/leet-code/tree/master/0451-sort-characters-by-frequency) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/aditya-dhiman-07/leet-code/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/aditya-dhiman-07/leet-code/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Binary Indexed Tree
 |  |
 | ------- |
