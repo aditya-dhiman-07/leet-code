@@ -299,12 +299,14 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/aditya-dhiman-07/leet-code/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/aditya-dhiman-07/leet-code/tree/master/0144-binary-tree-preorder-traversal) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/aditya-dhiman-07/leet-code/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0079-word-search](https://github.com/aditya-dhiman-07/leet-code/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/aditya-dhiman-07/leet-code/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/aditya-dhiman-07/leet-code/tree/master/0144-binary-tree-preorder-traversal) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/aditya-dhiman-07/leet-code/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0386-lexicographical-numbers](https://github.com/aditya-dhiman-07/leet-code/tree/master/0386-lexicographical-numbers) |
 ## Binary Search Tree
@@ -329,6 +331,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/aditya-dhiman-07/leet-code/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/aditya-dhiman-07/leet-code/tree/master/0144-binary-tree-preorder-traversal) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/aditya-dhiman-07/leet-code/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Trie
 |  |
@@ -463,6 +466,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/aditya-dhiman-07/leet-code/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/aditya-dhiman-07/leet-code/tree/master/0144-binary-tree-preorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/aditya-dhiman-07/leet-code/tree/master/0234-palindrome-linked-list) |
 | [1021-remove-outermost-parentheses](https://github.com/aditya-dhiman-07/leet-code/tree/master/1021-remove-outermost-parentheses) |
 ## Floyd's Cycle Finding Algorithm
